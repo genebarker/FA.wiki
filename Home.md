@@ -6,14 +6,14 @@ This is a fork of the official [FrontAccounting][1] repository. This repository 
 
 ```
                     future stuff we need now
-        +----->----->----->----->----->----->----->----+
+        +----------->----------->----------->----------+
         |                                              |
         |                                              v
 upstream/unstable --> upstream/master --> master --> fixes --> sifa
         ^                                              |
         |                                              v
-        +-----<-----<-----<-----<-----<-----<-----<----+
-                   stuff official FA team likes
+        +-----------<-----------<-----------<----------+
+                    stuff official team likes
 ```
 
 - **master** - Copy of the official repository (releases are tagged)

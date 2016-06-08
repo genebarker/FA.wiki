@@ -10,10 +10,10 @@ This is a fork of the official [FrontAccounting][1] repository. This repository 
         |                                              |
         |                                              v
 upstream/unstable --> upstream/master --> master --> fixes --> sifa
-        ^                                              |
-        |                                              v
-        +-----------<-----------<-----------<----------+
-                    stuff official team likes
+        ^                       ^                      |
+        |                       |                      v
+        +-----------<-----------+-----------<----------+
+                    stuff official team wants
 ```
 
 - **master** - Copy of the official repository (releases are tagged)

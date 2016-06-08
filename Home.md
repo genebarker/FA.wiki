@@ -5,11 +5,15 @@ This is a fork of the official [FrontAccounting][1] repository. This repository 
 ## Branches and Workflow
 
 ```
-master ----> fixes ----> sifa
-   ^           |
-   |           v
-   +-----<-----+
-    good stuff
+                    future stuff we need now
+        +----->----->----->----->----->----->----->----+
+        |                                              |
+        |                                              v
+upstream/unstable --> upstream/master --> master --> fixes --> sifa
+        ^                                              |
+        |                                              v
+        +-----<-----<-----<-----<-----<-----<-----<----+
+                   stuff official FA team likes
 ```
 
 - **master** - Copy of the official repository (releases are tagged)

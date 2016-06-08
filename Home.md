@@ -1,0 +1,29 @@
+## Welcome to the FA Wiki!
+
+This is a fork of the official [FrontAccounting][1] repository. This repository is setup specifically to be the home of our on-the-ground bug fixes and enhancements and some customer specific modifications.
+
+## Branches and Workflow
+
+```
+(official)          (fixes)           (customer)
+upstream/master --> origin/master --> origin/sifa
+        ^                 |
+        |                 v
+        +-----<-----<-----+
+         accepted changes
+```
+
+Our workflow is designed to:
+
+1. Use the official [FrontAccounting][1] repository as the baseline;
+2. Provide clean way to share our on-the-ground bug fixes and enhancements; and
+3. To separate out customer specific modifications.
+
+## Tags
+
+We also use this repository to tag official releases so that they can easily be selected.
+
+- 2.3.24 on 03 Feb 2016 commit `4507cd0059703d39f3e31230c9abe7494334ef4f`
+- 2.3.25 on 21 Feb 2016 commit `00176a65f0735173916fe047f3ea3099474ddc14`
+
+[1]: https://github.com/FrontAccountingERP/FA

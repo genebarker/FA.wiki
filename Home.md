@@ -5,13 +5,16 @@ This is a fork of the official [FrontAccounting][1] repository. This repository 
 ## Branches and Workflow
 
 ```
-(official)          (fixes)           (customer)
-upstream/master --> origin/master --> origin/sifa
-        ^                 |
-        |                 v
-        +-----<-----<-----+
-         accepted changes
+master ----> fixes ----> sifa
+   ^           |
+   |           v
+   +-----<-----+
+    good stuff
 ```
+
+- **master** - Copy of the official repository (releases are tagged)
+- **fixes** - Our on-the-ground bug fixes and enhancements
+- **sifa** - Customer specific modifications
 
 Our workflow is designed to:
 
@@ -21,7 +24,7 @@ Our workflow is designed to:
 
 ## Tags
 
-We also use this repository to tag official releases so that they can easily be selected.
+Official releases are tagged so that they can easily be selected.
 
 - 2.3.24 on 03 Feb 2016 commit `4507cd0059703d39f3e31230c9abe7494334ef4f`
 - 2.3.25 on 21 Feb 2016 commit `00176a65f0735173916fe047f3ea3099474ddc14`
@@ -32,6 +35,5 @@ For example, say you want to work with the official 2.3.25 release:
 $ git checkout -b mymod 2.3.25
 Switched to a new branch 'mymod'
 ```
-
 
 [1]: https://github.com/FrontAccountingERP/FA

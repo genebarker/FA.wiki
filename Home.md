@@ -10,9 +10,9 @@ This is a fork of the official [FrontAccounting][1] repository. This repository 
         |                                              |
         |                                              v
 upstream/unstable --> upstream/master --> master --> fixes --> sifa
-        ^                       ^                      |
-        |                       |                      v
-        +-----------<-----------+-----------<----------+
+        ^                     ^                        |
+        |                     |                        v
+        +-----------<---------+-<-----------<----------+
                     stuff official team wants
 ```
 

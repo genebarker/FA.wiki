@@ -10,7 +10,7 @@ This is a fork of the official [FrontAccounting][1] repository. This repository 
     |                     |
     |                     v
 unstable --> master --> fixes --> sifa
-    ^           ^         ^
+    ^           ^         |
     |           |         |
     +------<-------<------+
       stuff FA team wants

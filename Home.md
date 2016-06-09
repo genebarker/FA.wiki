@@ -5,26 +5,29 @@ This is a fork of the official [FrontAccounting][1] repository. This repository 
 ## Branches and Workflow
 
 ```
-                    future stuff we need now
-        +----------->----------->----------->----------+
-        |                                              |
-        |                                              v
-upstream/unstable --> upstream/master --> master --> fixes --> sifa
-        ^                     ^                        |
-        |                     |                        v
-        +-----------<---------+-<-----------<----------+
-                    stuff official team wants
+     future stuff we need
+    +------>------->------+
+    |                     |
+    |                     v
+unstable --> master --> fixes --> sifa
+    ^           ^         ^
+    |           |         |
+    +------>------->------+
+      stuff FA team wants
 ```
 
-- **master** - Copy of the official repository (releases are tagged)
-- **fixes** - Our on-the-ground bug fixes and enhancements
-- **sifa** - Customer specific modifications
+- **unstable** - Official repository's development code
+- **master** - Official repository's production code (releases are tagged)
+- **fixes** - Our on-the-ground bug fixes and enhancements code
+- **sifa** - Customer specific modifications for SIFA
 
 Our workflow is designed to:
 
 1. Use the official [FrontAccounting][1] repository as the baseline;
 2. Provide clean way to share our on-the-ground bug fixes and enhancements; and
 3. To separate out customer specific modifications.
+
+Our goal is to keep the **fixes** branch very close to the official **master** (with minimal code differences). To do so, we'll share our fixes and enhancements with the community, report defects with the official team, and encourage these changes (or better ones!) to make their way into an official release.
 
 ## Tags
 

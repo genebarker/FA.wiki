@@ -18,7 +18,7 @@ unstable --> master --> fixes --> sifa
 
 - **unstable** - Official repository's development code
 - **master** - Official repository's production code (releases are tagged)
-- **fixes** - Our on-the-ground bug fixes and enhancements code
+- **fixes** - Our on-the-ground bug fixes and enhancements
 - **sifa** - Customer specific modifications for SIFA
 
 Our workflow is designed to:

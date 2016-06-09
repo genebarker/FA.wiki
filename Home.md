@@ -27,7 +27,7 @@ Our workflow is designed to:
 2. Provide clean way to share our on-the-ground bug fixes and enhancements; and
 3. To separate out customer specific modifications.
 
-Our goal is to keep the **fixes** branch very close to the official **master** (with minimal code differences). The ideas is to flow our ideas and changes back to the official team so that they can make their way into an official release.
+Our goal is to keep the **fixes** branch very close to the official **master** (with minimal code differences). The strategy for achieving this is to flow our ideas and changes back to the official team so that they can make their way into an official release (and out of **fixes**!).
 
 ## Tags
 

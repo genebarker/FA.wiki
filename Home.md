@@ -6,9 +6,9 @@ This is a fork of the official [FrontAccounting][1] repository. This repository 
 
 Official releases are tagged so that they can easily be selected.
 
-- `2.3.24` on 03 Feb 2016 commit `4507cd0059703d39f3e31230c9abe7494334ef4f`
-- `2.3.25` on 21 Feb 2016 commit `00176a65f0735173916fe047f3ea3099474ddc14`
-- `2.4.RC1` on 23 Feb 2016 commit `b235c15fce03f3b6a6eb7187e7c73ad0f3ef33d9`
+- **2.3.24** on 03 Feb 2016 commit `4507cd0059703d39f3e31230c9abe7494334ef4f`
+- **2.3.25** on 21 Feb 2016 commit `00176a65f0735173916fe047f3ea3099474ddc14`
+- **2.4.RC1** on 23 Feb 2016 commit `b235c15fce03f3b6a6eb7187e7c73ad0f3ef33d9`
 
 For example, say you want to work with the official 2.3.25 release:
 

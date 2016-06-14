@@ -1,6 +1,9 @@
 ## Welcome to the FA Wiki!
 
-This is a fork of the official [FrontAccounting][1] repository. This repository is setup specifically to be the home of our on-the-ground bug fixes / enhancements and some customer specific modifications.
+This is a fork of the official [FrontAccounting][1] repository. This repository is setup to:
+
+1. Support our popular FrontAccounting docker image [genebarker/frontaccounting][2]; and
+2. Serve as the home of our on-the-ground bug fixes, enhancements, and modifications.
 
 ## Tags
 
@@ -45,3 +48,4 @@ Our workflow is designed to:
 Our goal is to keep the **fixes** branch very close to the official **master** (with minimal code differences). The strategy for achieving this is to flow ideas back to the official team so that the improvements can make their way into an official release (and out of **fixes**!).
 
 [1]: https://github.com/FrontAccountingERP/FA
+[2]: https://hub.docker.com/r/genebarker/frontaccounting/

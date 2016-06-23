@@ -1,4 +1,4 @@
-## Welcome to the FA Wiki!
+## Welcome to the Wiki!
 
 This is a fork of the official [FrontAccounting][1] repository. This repository is setup to:
 

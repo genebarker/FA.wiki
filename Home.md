@@ -47,5 +47,13 @@ Our workflow is designed to:
 
 Our goal is to keep the **fixes** branch very close to the official **master** (with minimal code differences). The strategy for achieving this is to flow ideas back to the official team so that the improvements can make their way into an official release (and out of **fixes**!).
 
+### fixes
+
+To see what's in the `fixes` branch see the following resources:
+
+- [Commit history][3] contains the complete picture
+- `FIXLOG.txt` in the root serves as an addendum to `CHANGELOG.txt`
+
 [1]: https://github.com/FrontAccountingERP/FA
 [2]: https://hub.docker.com/r/genebarker/frontaccounting/
+[3]: https://github.com/genebarker/FA/commits/fixes

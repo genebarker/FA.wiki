@@ -54,6 +54,14 @@ To see what's in the `fixes` branch see the following resources:
 - [Commit history][3] contains the complete picture
 - `FIXLOG.txt` in the root serves as an addendum to `CHANGELOG.txt`
 
+### sifa
+
+To see what's in the `sifa` branch see the following resources:
+
+- [Commit history][4] contains the complete picture
+- `FIXLOG.txt` and `SIFALOG.txt` serve as addendum to `CHANGELOG.txt`
+
 [1]: https://github.com/FrontAccountingERP/FA
 [2]: https://hub.docker.com/r/genebarker/frontaccounting/
 [3]: https://github.com/genebarker/FA/commits/fixes
+[4]: https://github.com/genebarker/FA/commits/sifa

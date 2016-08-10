@@ -2,8 +2,8 @@
 
 This is a fork of the official [FrontAccounting][1] repository. This repository is setup to:
 
-1. Support our popular FrontAccounting docker image [genebarker/frontaccounting][2]; and
-2. Serve as the home of our on-the-ground bug fixes, enhancements, and modifications.
+1. Support the popular FrontAccounting docker image [genebarker/frontaccounting][2]; and
+2. Serve as the home of my on-the-ground bug fixes, enhancements, and modifications done for clients.
 
 ## Tags
 
@@ -23,7 +23,7 @@ Switched to a new branch 'mymod'
 ## Branches and Workflow
 
 ```
-     future stuff we need
+     future stuff I need
     +------>------->------+
     |                     |
     |                     v
@@ -36,16 +36,16 @@ unstable --> master --> fixes --> sifa
 
 - **unstable** - Official repository's development code
 - **master** - Official repository's production code (releases are tagged)
-- **fixes** - Our on-the-ground bug fixes and enhancements
-- **sifa** - Customer specific modifications for SIFA
+- **fixes** - My on-the-ground bug fixes and enhancements
+- **sifa** - Client specific modifications
 
-Our workflow is designed to:
+The workflow is designed to:
 
 1. Use the official [FrontAccounting][1] repository as the baseline;
-2. Provide clean way to share our on-the-ground bug fixes and enhancements; and
+2. Provide clean way to share my on-the-ground bug fixes and enhancements; and
 3. To separate out customer specific modifications.
 
-Our goal is to keep the **fixes** branch very close to the official **master** (with minimal code differences). The strategy for achieving this is to flow ideas back to the official team so that the improvements can make their way into an official release (and out of **fixes**!).
+My goal is to keep the **fixes** branch very close to the official **master** (with minimal code differences). The strategy for achieving this is to flow ideas back to the official team so that the improvements can make their way into an official release (and out of **fixes**!).
 
 ### fixes
 

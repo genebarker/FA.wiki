@@ -2,8 +2,9 @@
 
 This is a fork of the official [FrontAccounting][1] repository. This repository is setup to:
 
-1. Support the popular FrontAccounting docker image [genebarker/frontaccounting][2]; and
-2. Serve as the home of my on-the-ground bug fixes, enhancements, and modifications done for clients.
+1. Support the popular FrontAccounting docker image [genebarker/frontaccounting][2];
+2. Serve as the home of my on-the-ground bug fixes, enhancements, and modifications done for clients; and
+3. Comply with [GNU General Public License][5].
 
 ## Tags
 
@@ -65,3 +66,4 @@ To see what's in the `sifa` branch see the following resources:
 [2]: https://hub.docker.com/r/genebarker/frontaccounting/
 [3]: https://github.com/genebarker/FA/commits/fixes
 [4]: https://github.com/genebarker/FA/commits/sifa
+[5]: https://www.gnu.org/licenses/gpl-3.0.en.html

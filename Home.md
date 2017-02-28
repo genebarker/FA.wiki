@@ -53,14 +53,14 @@ My goal is to keep the **fixes** branch very close to the official **master** (w
 To see what's in the `fixes` branch see the following resources:
 
 - [Commit history][3] contains the complete picture
-- `FIXLOG.txt` in the root serves as an addendum to `CHANGELOG.txt`
+- `FIXLOG.txt` serves as an addendum to `CHANGELOG.txt` of official **2.3.25**
 
 ### sifa
 
 To see what's in the `sifa` branch see the following resources:
 
 - [Commit history][4] contains the complete picture
-- `FIXLOG.txt` and `SIFALOG.txt` serve as addendum to `CHANGELOG.txt`
+- `SIFALOG.txt` serves as an addendum to `CHANGELOG.txt` of official **2.3.25**
 
 [1]: https://github.com/FrontAccountingERP/FA
 [2]: https://hub.docker.com/r/genebarker/frontaccounting/

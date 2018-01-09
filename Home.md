@@ -10,14 +10,21 @@ This is a fork of the official [FrontAccounting][1] repository. This repository 
 
 Official releases are tagged so that they can easily be selected.
 
-- **2.3.24** on 03 Feb 2016 commit `4507cd0059703d39f3e31230c9abe7494334ef4f`
-- **2.3.25** on 21 Feb 2016 commit `00176a65f0735173916fe047f3ea3099474ddc14`
+### Version 2.4.x
+- **2.4.3** on 10 Nov 2017 commit `0f9f517f184a6cae12d1b57b4b6da9cb51efb76b`
+- **2.4.2** on 31 Jul 2017 commit `480e5f57b0cd2f439b0f8f8ea7cfe9f630b8b4e9`
+- **2.4.1** on 23 May 2017 commit `615175f06d54958e4074216a1a38fc4302435b85`
 - **2.4.RC1** on 23 Feb 2016 commit `b235c15fce03f3b6a6eb7187e7c73ad0f3ef33d9`
 
-For example, say you want to work with the official 2.3.25 release:
+### Version 2.3.x
+- **2.3.26** on 23 May 2017 commit `113a0f4ffc2b8860505bcc26574e8b6e1dddab65`
+- **2.3.25** on 21 Feb 2016 commit `00176a65f0735173916fe047f3ea3099474ddc14`
+- **2.3.24** on 03 Feb 2016 commit `4507cd0059703d39f3e31230c9abe7494334ef4f`
+
+For example, say you want to work with the official 2.4.3 release:
 
 ```
-$ git checkout -b mymod 2.3.25
+$ git checkout -b mymod 2.4.3
 Switched to a new branch 'mymod'
 ```
 
@@ -47,6 +54,8 @@ The workflow is designed to:
 3. To separate out customer specific modifications.
 
 My goal is to keep the **fixes** branch very close to the official **master** (with minimal code differences). The strategy for achieving this is to flow ideas back to the official team so that the improvements can make their way into an official release (and out of **fixes**!).
+
+Currently, the **fixes** and **sifa** branches are based on the 2.3 version. The plan is to migrate up to 2.4 after the development activity settles down a bit. Forking from 2.3 long term is contrary to the goals of this work. 
 
 ### fixes
 

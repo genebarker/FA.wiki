@@ -55,7 +55,7 @@ The workflow is designed to:
 
 My goal is to keep the **fixes** branch very close to the official **master** (with minimal code differences). The strategy for achieving this is to flow ideas back to the official team so that the improvements can make their way into an official release (and out of **fixes**!).
 
-Currently, the **fixes** and **sifa** branches are based on the 2.3 version. The plan is to migrate up to 2.4 after the development activity settles down a bit. Forking from 2.3 long term is contrary to the goals of this work. 
+Currently, the **fixes** and **sifa** branches are based on the 2.3 version. The plan is to migrate up to 2.4 after the development activity settles down a bit. Forking from 2.3 long term is not viable. 
 
 ### fixes
 

@@ -3,7 +3,7 @@
 This is a fork of the official [FrontAccounting][1] repository. This repository is setup to:
 
 1. Support the popular FrontAccounting docker image [genebarker/frontaccounting][2];  
-   (currently defaults to 2.4.3 official release)
+   (currently defaults to 2.4.3 official)
 2. Serve as the home of my on-the-ground bug fixes, enhancements, and modifications done for clients; and
 3. Comply with [GNU General Public License][5].
 

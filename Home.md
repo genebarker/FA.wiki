@@ -22,10 +22,10 @@ Official releases are tagged so that they can easily be selected.
 - **2.3.25** on 21 Feb 2016 commit `00176a65f0735173916fe047f3ea3099474ddc14`
 - **2.3.24** on 03 Feb 2016 commit `4507cd0059703d39f3e31230c9abe7494334ef4f`
 
-For example, say you want to work with the official 2.4.3 release:
+For example, say you want to work the hardened 2.3 release:
 
 ```
-$ git checkout -b mymod 2.4.3
+$ git checkout -b mymod 2.3.26
 Switched to a new branch 'mymod'
 ```
 

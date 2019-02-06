@@ -12,6 +12,7 @@ This is a fork of the official [FrontAccounting][1] repository. This repository 
 Official releases are tagged so that they can easily be selected.
 
 ### Version 2.4.x
+- **2.4.6** on 24 Dec 2018 commit `4ab13d80235f92856a8b5ed74ba3e07df70aa78f`
 - **2.4.5** on 07 Dec 2018 commit `080086d679db208567059b420ebfb5fcd7aae5b5`
 - **2.4.4** on 18 Mar 2018 commit `de943e150d36f815a02d4996e532a5e4e7510bc8`
 - **2.4.3** on 10 Nov 2017 commit `0f9f517f184a6cae12d1b57b4b6da9cb51efb76b`
